@@ -5,23 +5,23 @@ class Distroplane < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aalsanie/distroplane/releases/download/v0.9.3/distroplane_0.9.3_darwin_arm64.tar.gz"
-      sha256 "5cb937c44cb407d2456123a0f2f9e50b6a6f703f095fd88b80265cdf60e504a7"
+      url "https://github.com/aalsanie/distroplane/releases/download/v1.0.0/distroplane_1.0.0_darwin_arm64.tar.gz"
+      sha256 "5a32560375482fe62fee8247965ee12fcd7a440534041240e327e86e40d6ddea"
     end
     on_intel do
-      url "https://github.com/aalsanie/distroplane/releases/download/v0.9.3/distroplane_0.9.3_darwin_amd64.tar.gz"
-      sha256 "2a2f96ef2d03df67da9c28b58c737dcd2533553f5e660da58ee06f1588e7f181"
+      url "https://github.com/aalsanie/distroplane/releases/download/v1.0.0/distroplane_1.0.0_darwin_amd64.tar.gz"
+      sha256 "0998d128a4612ea9f26706d8e4bdef7e60367744727d5fb5d739849a7790e2f0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aalsanie/distroplane/releases/download/v0.9.3/distroplane_0.9.3_linux_arm64.tar.gz"
-      sha256 "36bdfb83209cfe7060ebffca28b85b4996d4fdc3b05d130e732b7b6426432055"
+      url "https://github.com/aalsanie/distroplane/releases/download/v1.0.0/distroplane_1.0.0_linux_arm64.tar.gz"
+      sha256 "11b9c092d99ffcdaee6a0f89e848e7e85d8cda6798d76a9d73531a84b30a3cf4"
     end
     on_intel do
-      url "https://github.com/aalsanie/distroplane/releases/download/v0.9.3/distroplane_0.9.3_linux_amd64.tar.gz"
-      sha256 "900e4e55aa4c54990c053d2cb7c55b5c7e814a76f76314c266380a53ab88335c"
+      url "https://github.com/aalsanie/distroplane/releases/download/v1.0.0/distroplane_1.0.0_linux_amd64.tar.gz"
+      sha256 "e7e2fecaed4303c8f820c2c44b24be0bbd073bf65cb6c889ddcea8909c3e311f"
     end
   end
 
